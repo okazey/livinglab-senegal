@@ -1,0 +1,24 @@
+flowchart LR
+    subgraph Nord
+        SL["🌾 Saint-Louis<br/> LL Agricole sectoriel"]
+    end
+    subgraph Ouest
+        DK["💻 Dakar<br/> LL Numérique & académique<br/> Hub de coordination"]
+    end
+    subgraph Centre-Ouest
+        DB["🌱 Ndangalma · Diourbel<br/> LL Agricole communautaire<br/> ⭐ Pilote fondateur"]
+    end
+    subgraph Centre
+        KK["🥜 Kaolack<br/> LL Agricole territorial"]
+    end
+    subgraph Sud
+        ZG["🐟 Ziguinchor<br/> LL Multi-sectoriel"]
+    end
+
+    DK <-->|Coordination nationale| DB
+    DK <-->|Appui technique| SL
+    DK <-->|Appui technique| KK
+    DK <-->|Appui technique| ZG
+    DB -.->|Modèle reproductible| KK
+    DB -.->|Modèle reproductible| SL
+    DB -.->|Modèle reproductible| ZG

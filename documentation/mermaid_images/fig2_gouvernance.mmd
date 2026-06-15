@@ -1,0 +1,31 @@
+flowchart TD
+    subgraph National
+        FDSUT["🏦 FDSUT<br/> Coordination nationale"]
+        i2CAT["🌍 Fondation i2CAT / ENoLL<br/>Partenaire international"]
+    end
+
+    subgraph Scientifique
+        CS["🔬 Comité Scientifique<br/>10 experts interdisciplinaires<br/>Président : Karim SY"]
+    end
+
+    subgraph Stratégique
+        CP["📋 Comité de Pilotage<br/> FDSUT · collectivité · chercheurs<br/> réunion trimestrielle"]
+    end
+
+    subgraph Opérationnel
+        CT["⚙️ Comité Technique<br/> équipe gestion · terrain<br/> réunion mensuelle"]
+    end
+
+    subgraph Terrain
+        ET["🌾 Équipe d'expérimentation"]
+        COM["👥 Communautés<br/> (GIE · coopératives · associations)"]
+    end
+
+    FDSUT <--> i2CAT
+    FDSUT --> CS
+    FDSUT --> CP
+    i2CAT --> CS
+    CP --> CT
+    CT --> ET
+    ET <--> COM
+    CS -.->|avis scientifiques| CP

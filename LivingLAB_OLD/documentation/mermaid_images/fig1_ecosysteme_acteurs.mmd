@@ -1,0 +1,12 @@
+flowchart TD
+    LL(("🌱<br/> Living Lab"))
+
+    LL <--> R["🎓 Chercheurs & Académiques<br/> (IFAN, ISRA, universités,<br/> comité scientifique)"]
+    LL <--> U["👩‍🌾 Usagers & Communautés<br/> (agriculteurs, éleveurs,<br/> pêcheurs, GIE, coopératives)"]
+    LL <--> I["🏛️ Institutions publiques<br/> (FDSUT, collectivités,<br/> ministères)"]
+    LL <--> P["🏢 Partenaires privés<br/> (opérateurs, startups,<br/> entreprises AgriTech)"]
+    LL <--> INT["🌍 Partenaires internationaux<br/> (i2CAT, ENoLL,<br/> EXPERTISE France)"]
+
+    R <-.->|Co-conception| U
+    I <-.->|Cadre & financement| R
+    INT <-.->|Expertise & réseau| I

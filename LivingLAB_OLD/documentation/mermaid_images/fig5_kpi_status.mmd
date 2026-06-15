@@ -1,0 +1,13 @@
+flowchart LR
+    P1["1️⃣ Diagnostic"]:::done
+    P2["2️⃣ Co-design"]:::done
+    P3["3️⃣ Prototypage"]:::done
+    P4["4️⃣ Expérimentation"]:::active
+    P5["5️⃣ Évaluation"]:::pending
+    P6["6️⃣ Diffusion"]:::pending
+
+    P1 --> P2 --> P3 --> P4 --> P5 --> P6
+
+    classDef done fill:#d4edda,stroke:#28a745
+    classDef active fill:#fff3cd,stroke:#856404
+    classDef pending fill:#f8f9fa,stroke:#adb5bd
